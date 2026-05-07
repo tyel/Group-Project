@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="shortcut icon" href="ddrop.jpg">
+    <link rel="stylesheet" href="2home complete.css">
+
+    <script src="2home complete.js"></script>
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo-text">DEAD DROP TRACKER</div>
+        <div class="nav-links">
+            <button onclick="showSection('home')" id="nav-home">Home</button>
+            <button onclick="showSection('dashboard')" id="nav-dashboard">Dashboard</button>
+            <button onclick="showSection('how-to')" id="nav-how-to">How to Use</button>
+            <a href= "4about complete.html">About Us</a>
+            <button class="btn-logout" onclick="handleLogout()">Logout</button>
+        </div>
+    </nav>
+
+    <div id="home-section" class="container">
+        <div class="home-centered">
+            <h1>THE DEAD DROP</h1>
+            <p>Welcome to your academic mission control. Track your assignments, projects, and exams in one place with real-time countdowns.</p>
+            <button class="main-btn" style="padding: 18px 50px; font-size: 1.1rem;" onclick="showSection('dashboard')">Go to My Dashboard</button>
+
+
+
+            <!--Inaadd ko na bagong content sa home  -->
+    <div class="subcont">
+            <div class="card boxxes">
+                <h3 class="boxtitle blue-text">WHAT IS DEAD DROP?</h3>
+                <p class="boxtext">Dead Drop Tracker organizes, prioritizes, and tracks all of your deadlines in a single, simple system. With Deadline Tracker's alerts, and simple task filtering.</p>
+            </div>
+
+            <div class="card boxxes">
+                <h3 class="boxtitle red-text">OBJECTIVE</h3>
+                <p class="boxtext">Eliminate academic procrastination. The Dead Drop Tracker provides a visual countdown of your most critical deadlines, ensuring no mission is left unfinished.</p>
+            </div>
+
+            <div class="card boxxes">
+                <h3 class="boxtitle yellow-text">DETAILS</h3>
+                <p class="boxtext">Our system categorizes tasks by threat level: <b class="red-text">Critical</b>, <b class="yellow-text">Warning</b>, and <b class="green-text">Safe</b>. Watch the clock—it never stops.</p>
+            </div>
+
+            <div class="card boxxes">
+                <h3 class="boxtitle green-text">DEPLOYMENT</h3>
+                <p class="boxtext">Ready to engage? Navigate to your Dashboard to begin logging tasks and securing your semester's success.</p>
+            </div>
+        </div>             
+    </div>
+    </div>
+
+    <div id="dashboard-section" class="container hidden">
+        <div class="stats-container">
+            <div class="box box-red">
+                <span class="box-num" id="red-total">0</span>
+                <span class="box-label">CRITICAL ( < 24H )</span>
+            </div>
+
+            <div class="box box-yellow">
+                <span class="box-num" id="yellow-total">0</span>
+                <span class="box-label">WARNING ( < 72H )</span>
+            </div>
+
+            <div class="box box-green">
+                <span class="box-num" id="green-total">0</span>
+                <span class="box-label">SAFE ( > 3 DAYS )</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h4 style="margin-bottom: 15px; font-size: 13px; color: #94a3b8; letter-spacing: 1px;">ADD NEW TASK</h4>
+
+            <div class="input-row">
+                <input type="text" id="taskInput" style="flex: 3; min-width: 250px;" placeholder="Task Name (e.g. Final Project)">
+                <input type="datetime-local" id="dateInput" style="flex: 1.5; min-width: 180px;">
+                <select id="priorityInput" style="flex: 1; min-width: 120px;">
+                    <option value="High">High Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+                <button class="main-btn" onclick="addNewTask()">Submit Task</button>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <span style="font-weight: 800; font-size: 11px; color: #46566b; letter-spacing: 1px;">FILTER BY URGENCY:</span>
+            <div class="pill active" id="filter-All" onclick="setFilter('All')">All</div>
+            <div class="pill" id="filter-CRITICAL" onclick="setFilter('CRITICAL')"><div class="dot" style="background-color: #ef4444;"></div> Critical</div>
+            <div class="pill" id="filter-WARNING" onclick="setFilter('WARNING')"><div class="dot" style="background-color: #f59e0b;"></div> Warning</div>
+            <div class="pill" id="filter-SAFE" onclick="setFilter('SAFE')"><div class="dot" style="background-color: #10b981;"></div> Safe</div>
+        </div>
+
+        <div class="grid-container" id="taskDisplay"></div>
+    </div>
+
+    <div id="how-to-section" class="container hidden">
+        <div class="card how-to-card">
+            <h2>Guide: How to Use the Dead Drop</h2>
+            <ul>
+                <li><strong>Dashboard:</strong> This is where you manage your tasks. Use the input form at the top to add a new deadline.</li>
+
+                <li><strong>Urgency Filtering:</strong> Use the filters to focus only on tasks that are expiring soon.</li>
+
+                <li><strong>Real-time Countdowns:</strong> The system automatically updates every second to show how much time is left.</li>
+                
+                <li><strong>Color Coding:</strong> 
+                    <br>🔴 Red (Critical): Less than 24 hours left.
+                    <br>🟡 Yellow (Warning): Less than 3 days left.
+                    <br>🟢 Green (Safe): More than 3 days left.
+                </li>
+            </ul>
+        </div>
+
+        <div class="card how-to-card">
+            <h2>Guide: What to use?</h2>
+            <ul>
+                <li><strong>Priotity:</strong> It helps you decide which task to tackle first when multiple tasks fall into the same urgency color zone.</li>
+                
+                <li><strong>Priority Level:</strong> 
+                    <br><b>High Priority:</b> When a High Priority task enters the Critical (Red) zone (less than 24 hours left), it should be treated as your absolute <b>TOP</b> priority.
+                    <br><b>Medium Priority:</b> It represents the steady flow of academic work that needs to be managed without immediate panic.
+                    <br><b>Low Priority:</b> Allows you to keep track of smaller chores without letting them clutter your dashboard or distract you from more vital deadlines.
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>

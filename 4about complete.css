@@ -1,0 +1,154 @@
+* { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: "Inter", sans-serif; 
+        }
+        
+        body { 
+            /* Same Gradient as Home/Dashboard */
+            background: linear-gradient(135deg, #e8f5ff 0%, #0050d8 100%); 
+            background-attachment: fixed;
+            color: #1e293b;
+            min-height: 100vh; 
+            padding: 40px 20px; 
+        }
+
+        .container { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+        }
+
+        .back-nav { 
+            margin-bottom: 30px;
+        }
+        
+        .back-btn { 
+            text-decoration: none; 
+            color: #1e293b; 
+            font-weight: 700; 
+            font-size: 0.95rem;
+            display: flex; 
+            align-items: center; 
+            gap: 8px; 
+            transition: 0.2s;
+            opacity: 0.9;
+        }
+
+        .back-btn:hover { 
+            opacity: 1;
+            color: #4f46e5;
+            transform: translateX(-5px); 
+        }
+
+        /* GLASSMORPHISM MAIN CARD */
+        .about-card {
+            background: rgba(255, 255, 255, 0.7); 
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 60px 40px; 
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h1 { 
+            font-size: 3rem; 
+            font-weight: 800; 
+            color: #1e293b; 
+            margin-bottom: 40px; 
+            letter-spacing: -1px;
+        }
+
+        /* TEAM GRID */
+        .team-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 25px; 
+            text-align: left; 
+        }
+
+        .member-link { 
+            text-decoration: none; 
+            display: block; 
+        }
+
+        /* GLASSMORPHISM MEMBER CARDS */
+        .member-card {
+            background: rgba(255, 255, 255, 0.4); 
+            backdrop-filter: blur(5px);
+            padding: 30px; 
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle indicator line */
+        .member-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 20%;
+            height: 60%;
+            width: 5px;
+            background: #6366f1;
+            border-radius: 0 5px 5px 0;
+            transition: 0.3s;
+        }
+
+        .member-card:hover {
+            background: rgba(255, 255, 255, 0.9); 
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border-color: #6366f1;
+        }
+
+        .member-card:hover::before {
+            height: 100%;
+            top: 0;
+        }
+
+        .member-name { 
+            display: block; 
+            font-size: 1.5rem; 
+            font-weight: 800; 
+            color: #1e293b; 
+        }
+        
+        .member-role { 
+            display: block; 
+            font-size: 0.95rem; 
+            color: #4f46e5; 
+            font-weight: 700; 
+            margin-top: 8px; 
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .view-cv { 
+            display: inline-block; 
+            margin-top: 20px; 
+            font-size: 0.75rem; 
+            font-weight: 800; 
+            color: #64748b; 
+            text-transform: uppercase; 
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        .member-card:hover .view-cv { 
+            color: #1e293b; 
+        }
+
+        /* Responsive adjustment */
+        @media (max-width: 600px) {
+            h1 { 
+                font-size: 2rem; 
+            }
+            .about-card { 
+                padding: 40px 20px; 
+            }
+        }

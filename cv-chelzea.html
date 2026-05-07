@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="ddrop.jpg">
+    <title>IT 5_Lab11_Fontamillas</title>
+    <!-- FontAwesome Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Eto yung binago para maging kakulay ng system ang labas */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9; /* Kakulay ng unang code */
+            margin: 0;
+            padding: 40px 20px;
+            user-select: none;
+        }
+
+        /* Niretain ang original styles mo dito pababa */
+        .resume-container {
+            width: 900px;
+            background-color: white;
+            margin: auto;
+            border-collapse: collapse;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Konting shadow para lutang sa bg */
+        }
+
+        .sidebar {
+            width: 30%;
+            background-color: #f0e9df;
+            padding: 40px 20px;
+            vertical-align: top;
+        }
+
+        .profile-img {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            border: 3px solid white;
+            object-fit: cover;
+            display: block;
+            margin: 25px auto;
+        }
+
+        .sidebar h2 {
+            font-size: 17px;
+            color: #333;
+            letter-spacing: 2px;
+            margin-top: 30px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .contact-info {
+            font-size: 13.5px;
+            line-height: 2;
+            margin-bottom: 20px;
+        }
+
+        .contact-info i {
+            width: 20px;
+            color: #1f4e79;
+            margin-right: 8px;
+        }
+
+        .main-content {
+            width: 70%;
+            padding: 0;
+            vertical-align: top;
+        }
+
+        .header-banner {
+            background-color: #1f4e79;
+            color: white;
+            padding: 45px 40px;
+        }
+
+        .header-banner h1 {
+            margin: 0;
+            font-size: 34px;
+            letter-spacing: 2px;
+        }
+
+        .content-padding {
+            padding: 20px 40px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 25px;
+            color: #333;
+        }
+
+        .section-title i {
+            background-color: #1f4e79;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            font-size: 14px;
+        }
+
+        .section-title hr {
+            flex-grow: 1;
+            margin-left: 15px;
+            border: none;
+            border-top: 1px solid #ccc;
+        }
+
+        .main-content p, .main-content li {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .job-title {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .signature-area {
+            margin-top: 50px;
+            text-align: right;
+            font-size: 14px;
+        }
+
+        /* Back button styling para hindi mawala */
+        .back-btn { 
+            display: inline-block; 
+            margin-bottom: 20px; 
+            color: #1f4e79; 
+            text-decoration: none; 
+            font-weight: 700; 
+            margin-left: calc(50% - 450px); /* Para pantay sa gilid ng table */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Link pabalik sa main -->
+    <a href="4about complete.html" class="back-btn">← Back to Team</a>
+
+    <table class="resume-container" align="center">
+        <tr>
+            <!-- Left Side -->
+            <td class="sidebar">
+                <img src="chelz.png" class="profile-img">
+                
+                <h2>CONTACT</h2>
+                <div class="contact-info">
+                    <i class="fa-solid fa-phone"></i> +63916-416-1201 <br>
+                    <i class="fa-solid fa-envelope"></i> fontamillaschelzea.a@gmail.com <br>
+                    <i class="fa-solid fa-location-dot"></i> Camili, Alcantara, Romblon <br>
+                    <i class="fa-solid fa-camera"></i> www.instagram.com/czjae
+                </div>
+
+                <h2>SKILLS</h2>
+                <ul style="font-size: 13.4px; line-height: 1.8;">
+                    <li>Programming</li>
+                    <li>Object-Oriented Programming</li>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Web Development</li>
+                    <li>Database Management</li>
+                    <li>Debugging and Troubleshooting</li>
+                    <li>Software Testing</li>
+                    <li>Version Control (Git)</li>
+                </ul>
+
+                <h2>TECH STACK</h2>
+                <ul style="font-size: 14.5px; line-height: 1.8; list-style: none; padding-left: 0;">
+                    <li><b>Languages:</b> C++, Java, Python</li>
+                    <li><b>Frontend:</b> HTML, CSS, JavaScript</li>
+                    <li><b>Backend:</b> Node.js, Express.js</li>
+                    <li><b>Database:</b> MySQL, MongoDB</li>
+                    <li><b>Tools:</b> VS Code, Git</li>
+                </ul>
+
+                <h2>CHARACTER REFERENCES</h2>
+                <div style="font-size: 15px; line-height: 1.5;">
+                    <b>Dr. Catherine Bhel B. Aguila</b> <br>
+                    Dean, CCMADI <br>
+                    042 - 111 - 0064 <br>
+                    Romblon State University <br>
+                    Liwanag, Odiongan, Romblon <br> <br>
+
+                    <b>PJ Zeder M. Drilon</b> <br>
+                    Faculty, CCMADI <br>
+                    0949 - 122 - 4495 <br>
+                    Romblon State University <br>
+                    Liwanag, Odiongan, Romblon
+                </div>
+            </td>
+
+            <!-- Right Side -->
+            <td class="main-content">
+                <div class="header-banner">
+                    <h1 style="margin:0;">CHELZEA ZHANIA JAE <br> A. FONTAMILLAS</h1>
+                    <b style="font-size: 18px; opacity: 0.9;">SOFTWARE DEVELOPER</b>
+                </div>
+
+                <div class="content-padding">
+                    <div class="section-title"><i class="fa-solid fa-user"></i> PROFILE <hr></div>
+                    <p>
+                        I am passionate about software development and technology, with a strong interest in building applications and solving problems creatively. I enjoy learning new programming languages, exploring modern technologies, and applying my skills to real-world projects. I am motivated to contribute to meaningful software solutions, work collaboratively in a team, and grow as a future professional in the tech industry.
+                    </p>
+
+                    <div class="section-title"><i class="fa-solid fa-briefcase"></i> WORK EXPERIENCE <hr></div>
+                    
+                    <div class="job-title">
+                        <span>Tech Solutions Inc.</span>
+                        <span>2028 - PRESENT</span>
+                    </div>
+                    <i>Junior Software Developer</i>
+                    <ul>
+                        <li>Developed and maintained web applicaions using JavaScript.</li>
+                        <li>Collaborated with ateam to design and implement software features.</li>
+                        <li>Debugged and tested applications to ensure performance and reliability.</li>
+                    </ul>
+
+                    <div class="job-title">
+                        <span>Accenture Inc.</span>
+                        <span>2027 - 2028</span>
+                    </div>
+                    <i>Frontend Developer Intern</i>
+                    <ul>
+                        <li>Built responsive web pages and interactive UI components using HTML, CSS, JavaScript</li>
+                        <li>Assisted in integrating APIs and managing databases.</li>
+                        <li>Participated in agile team meetings and contributed to project planning.</li>
+                    </ul>
+
+                    <div class="section-title"><i class="fa-solid fa-graduation-cap"></i> EDUCATION <hr></div>
+                    
+                    <div class="job-title">
+                        <span>Bachelor of Science in Information Technology</span>
+                        <span>2024 - 2028</span>
+                    </div>
+                    Romblon State University <br>
+                    <b>GPA: 1.36</b> <br><br>
+
+                    <div class="job-title">
+                        <span>Science, Technology, Engineering, and Mathematics</span>
+                        <span>2022 - 2024</span>
+                    </div>
+                    Alcantara National High School <br>
+                    <b>GPA: 94 | With Honors</b>
+
+                    <div class="section-title"><i class="fa-solid fa-chalkboard-user"></i> TRAININGS AND SEMINARS <hr></div>
+                    <ul>
+                        <li>Introduction to Web Development Seminar - March 15, 2024</li>
+                        <li>JavaScript Programming Fundamentals Workshop - July 5, 2024</li>
+                        <li>Modern Web Design and Development Training - December 19, 2025</li>
+                    </ul>
+
+                    <p style="font-style: italic; border-top: 1px solid #eee; padding-top: 15px;">
+                        I hereby certify that the above information is true and correct to the best of my knowledge and belief.
+                    </p>
+
+                    <div class="signature-area">
+                        <span style="display:inline-block; text-align:center;">
+                            <b>CHELZEA ZHANIA JAE A. FONTAMILLAS</b> <br>
+                            Applicant
+                        </span>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

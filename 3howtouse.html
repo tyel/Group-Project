@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="ddrop.jpg">
+    <title>Dead Drop - How to Use</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: "Inter", sans-serif; 
+        }
+
+        body { 
+            background: linear-gradient(135deg, #e8f5ff 0%, #0050d8 100%); 
+            background-attachment: fixed;
+            color: #1e293b; 
+            min-height: 100vh; 
+        }
+
+        nav { 
+            background: rgba(255, 255, 255, 0.7); 
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px); 
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 15px 40px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+        }
+
+        .logo-text { 
+            font-weight: 800; 
+            color: #6366f1; 
+            font-size: 1.25rem; 
+        }
+
+        .nav-links button, .nav-links a { 
+            background: transparent; 
+            border: none; 
+            color: #64748b; 
+            cursor: pointer; 
+            font-weight: 600; 
+            font-size: 14px; 
+            padding: 10px 22px; 
+            border-radius: 50px; 
+            transition: all 0.3s ease; 
+            text-decoration: none; 
+            display: inline-block;
+        }
+
+        .nav-links button.active { 
+            background-color: #6366f1 !important; 
+            color: #ffffff !important; 
+        }
+
+        .btn-logout { 
+            background: #fee2e2 !important; 
+            color: #ef4444 !important; 
+            padding: 8px 15px !important; 
+            border-radius: 15px !important; 
+        }
+
+        .container { 
+            width: 100%; 
+            max-width: 1100px; 
+            margin: 0 auto; 
+            padding: 40px 20px; 
+        }
+
+        .card { 
+            background: rgba(255, 255, 255, 0.65); 
+            backdrop-filter: blur(10px); 
+            padding: 25px; 
+            border-radius: 20px; 
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1); 
+            margin-bottom: 30px; 
+        }
+
+        .how-to-card { 
+            line-height: 1.8; 
+        }
+
+        .how-to-card h2 {
+            margin-bottom: 20px;
+            color: #6366f1;
+        }
+
+        .how-to-card li {
+            margin-left: 20px;
+            margin-bottom: 10px; 
+            color: #475569; 
+        }
+    </style>
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo-text">DEAD DROP TRACKER</div>
+        <div class="nav-links">
+            <button onclick="location.href='home complete.html'" id="nav-home">Home</button>
+            <button onclick="location.href='dashboard complete.html'" id="nav-dashboard">Dashboard</button>
+            <button class="active" id="nav-how-to">How to Use</button>
+            <a href= "4about complete.html">About Us</a>
+            <button class="btn-logout" onclick="handleLogout()">Logout</button>
+        </div>
+    </nav>
+
+
+    <div id="how-to-section" class="container">
+        <div class="card how-to-card">
+            <h2>Guide: How to Use the Dead Drop</h2>
+            <ul>
+                <li><strong>Dashboard:</strong> This is where you manage your tasks. Use the input form at the top to add a new deadline.</li>
+                <li><strong>Urgency Filtering:</strong> Use the filters to focus only on tasks that are expiring soon.</li>
+                <li><strong>Real-time Countdowns:</strong> The system automatically updates every second to show how much time is left.</li>
+                <li><strong>Color Coding:</strong> 
+                    <br>🔴 Red (Critical): Less than 24 hours left.
+                    <br>🟡 Yellow (Warning): Less than 3 days left.
+                    <br>🟢 Green (Safe): More than 3 days left.
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    
+</body>
+</html>
